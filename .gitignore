@@ -1,0 +1,32 @@
+﻿# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+target/
+target*/
+*.wasm
+
+# Cache directories
+.npm-cache/
+.cargo-target/
+.run-workspace/
+.stellar-config/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Test files
+.write-test
+
+# Large video files (use external hosting)
+*.mp4
+vedio/
+assets/videos/
